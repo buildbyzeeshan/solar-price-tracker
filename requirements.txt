@@ -1,4 +1,7 @@
+streamlit
+pandas
+matplotlib
+groq
+python-dotenv
 requests
 beautifulsoup4
-streamlit
-groq
