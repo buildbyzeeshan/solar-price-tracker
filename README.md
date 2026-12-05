@@ -1,6 +1,8 @@
 # Solar Price Tracker
 
-A web app that scrapes solar product prices from a Pakistani online store, calculates discounts, and use Groq API  to suggest the best deals.
+Live demo: https://solar-price-tracker-buildbyzeeshan.streamlit.app/
+
+A web app that scrapes solar product prices from a Pakistani online store, calculates discounts, and uses AI (Groq) to suggest the best deals.
 
 ## Features
 - Web scraping with requests and BeautifulSoup
